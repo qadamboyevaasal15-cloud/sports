@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone - Sport Mavsumotlari</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><i class="fas fa-running"></i> Sport<span>Zone</span></h1>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Bosh</a></li>
+                    <li><a href="#products">Mahsulotlar</a></li>
+                    <li><a href="#categories">Kategoriyalar</a></li>
+                    <li><a href="#brands">Brendlar</a></li>
+                </ul>
+                <a href="#products" class="btn-primary">Xarid qilish</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Harakatga Tayyor Bo'ling!</h1>
+            <p>Eng yangi sport kiyimlar, poyabzallar va aksesuarlar. Eng yaxshi narxlar kafolati!</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="features">
+            <div class="feature-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Tez Yetkazish</h3>
+                <p>1-3 kun ichida</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-medal"></i>
+                <h3>Brend</h3>
+                <p>Original mahsulotlar</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-undo"></i>
+                <h3>Qaytarish</h3>
+                <p>14 kun ichida</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-headset"></i>
+                <h3>Qo'llab-quvvatlash</h3>
+                <p>24/7 xizmat</p>
+            </div>
+        </section>
+
+        <section class="categories" id="categories">
+            <h2 class="section-title">Kategoriyalar</h2>
+            <div class="category-grid" id="categoryGrid"></div>
+        </section>
+
+        <section class="products" id="products">
+            <h2 class="section-title">Mashhur Mahsulotlar</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Hammasi</button>
+                <button class="filter-btn" data-filter="shoes">Poyabzal</button>
+                <button class="filter-btn" data-filter="clothes">Kiyim</button>
+                <button class="filter-btn" data-filter="accessories">Aksesuar</button>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="banners">
+            <div class="banner banner1">
+                <div>
+                    <h2>Yangi Mavsum</h2>
+                    <p>50% chegirma</p>
+                    <a href="#products" class="btn-banner">Xarid qilish</a>
+                </div>
+            </div>
+            <div class="banner banner2">
+                <div>
+                    <h2>Bepul Yetkazish</h2>
+                    <p>100,000 so'mdan boshlab</p>
+                    <a href="#products" class="btn-banner">Xarid qilish</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="brands" id="brands">
+            <h2 class="section-title">Brendlar</h2>
+            <div class="brand-grid">
+                <div class="brand-card">Nike</div>
+                <div class="brand-card">Adidas</div>
+                <div class="brand-card">Puma</div>
+                <div class="brand-card">Reebok</div>
+                <div class="brand-card">Under Armour</div>
+                <div class="brand-card">New Balance</div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2 class="section-title">Nima uchun biz?</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-store"></i>
+                    <h3>50+ Do'kon</h3>
+                    <p>O'zbekiston bo'ylab</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-box-open"></i>
+                    <h3>1000+ Mahsulot</h3>
+                    <p>Turli xil</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-users"></i>
+                    <h3>100,000+ Mijoz</h3>
+                    <p>Ishonchadi</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-star"></i>
+                    <h3>4.8 Reyting</h3>
+                    <p>Mijozlar bahosi</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>Yangiliklarga Obuna Bo'ling</h2>
+            <p>Eng yangi mahsulotlar va chegirmalar haqida xabarlar oling</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Email manzilingiz" required>
+                <button type="submit" class="btn-submit">Obuna bo'lish</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3><i class="fas fa-running"></i> Sport<span>Zone</span></h3>
+                    <p>Eng yaxshi sport mahsulotlari!</p>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@sportzone.uz</p>
+                </div>
+                <div>
+                    <h4>Ish vaqti</h4>
+                    <p>Dush-Shan: 09:00 - 21:00</p>
+                    <p>Yak: 10:00 - 20:00</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
